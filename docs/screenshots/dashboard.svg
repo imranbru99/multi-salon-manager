@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+<rect width="1440" height="900" fill="#f7f8fb"/>
+<rect x="0" y="0" width="520" height="900" rx="0" fill="#6d28d9"/>
+<text x="48" y="80" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="650" text-anchor="start">Quarryfield</text>
+<text x="48" y="160" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">Chairs today</text>
+<text x="48" y="230" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="54" font-weight="700" text-anchor="start">Rs88,092</text>
+<text x="48" y="280" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="18" font-weight="500" text-anchor="start">Karachi, Pakistan</text>
+<text x="48" y="360" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Open books</text>
+<text x="48" y="400" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" text-anchor="start">69</text>
+<text x="48" y="470" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="500" text-anchor="start">Crew on shift</text>
+<text x="48" y="510" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="36" font-weight="700" text-anchor="start">16</text>
+<text x="48" y="620" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="700" text-anchor="start">Multi Salon Manager</text>
+<text x="48" y="660" fill="#ffffff" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="500" text-anchor="start">GST 18%</text>
+<rect x="560" y="36" width="840" height="828" rx="24" fill="#ffffff"/>
+<text x="596" y="84" fill="#64748b" font-family="Segoe UI, Inter, sans-serif" font-size="14" font-weight="650" text-anchor="start">Live book</text>
+<text x="596" y="122" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="700" text-anchor="start">Service</text>
+<line x1="596" y1="230" x2="1340" y2="230" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="192" r="10" fill="#ede5fa"/>
+<text x="644" y="188" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Amina Chowdhury</text>
+<text x="644" y="212" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Booked</text>
+<text x="1340" y="198" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,607</text>
+<line x1="596" y1="308" x2="1340" y2="308" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="270" r="10" fill="#ede5fa"/>
+<text x="644" y="266" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Yusuf Ahmed</text>
+<text x="644" y="290" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">In chair</text>
+<text x="1340" y="276" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,631</text>
+<line x1="596" y1="386" x2="1340" y2="386" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="348" r="10" fill="#ede5fa"/>
+<text x="644" y="344" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Noor Chowdhury</text>
+<text x="644" y="368" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Done</text>
+<text x="1340" y="354" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,655</text>
+<line x1="596" y1="464" x2="1340" y2="464" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="426" r="10" fill="#ede5fa"/>
+<text x="644" y="422" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Farid Ahmed</text>
+<text x="644" y="446" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Late</text>
+<text x="1340" y="432" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,679</text>
+<line x1="596" y1="542" x2="1340" y2="542" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="504" r="10" fill="#ede5fa"/>
+<text x="644" y="500" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Lamia Chowdhury</text>
+<text x="644" y="524" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Booked</text>
+<text x="1340" y="510" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,629</text>
+<line x1="596" y1="620" x2="1340" y2="620" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="582" r="10" fill="#ede5fa"/>
+<text x="644" y="578" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Kabir Ahmed</text>
+<text x="644" y="602" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">In chair</text>
+<text x="1340" y="588" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,653</text>
+<line x1="596" y1="698" x2="1340" y2="698" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="660" r="10" fill="#ede5fa"/>
+<text x="644" y="656" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Nusrat Chowdhury</text>
+<text x="644" y="680" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Done</text>
+<text x="1340" y="666" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,677</text>
+<line x1="596" y1="776" x2="1340" y2="776" stroke="#e6eaf0" stroke-width="1"/>
+<circle cx="618" cy="738" r="10" fill="#ede5fa"/>
+<text x="644" y="734" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="650" text-anchor="start">Tariq Ahmed</text>
+<text x="644" y="758" fill="#6d28d9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600" text-anchor="start">Late</text>
+<text x="1340" y="744" fill="#0f172a" font-family="Segoe UI, Inter, sans-serif" font-size="16" font-weight="700" text-anchor="end">Rs3,701</text>
+</svg>
